@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Besher Labban | بشر لبان | Backend Engineer & CV</title>
+  <meta name="description" content="Backend Engineer (Node.js, NestJS, Express.js, MongoDB, PostgreSQL, Docker, Redis, scalable & real-time APIs)." />
+  <link rel="canonical" href="https://besherlabban.dev/" />
+  <meta name="robots" content="max-image-preview:large" />
+  <meta name="theme-color" content="#0d1117" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://besherlabban.dev/" />
+  <meta property="og:title" content="Besher Labban – Backend Engineer" />
+   <link rel="preload" as="image" href="/images/profile.jpg" />
+  <meta property="og:description" content="Node.js & NestJS backend engineer building resilient, observable platforms." />
+  <meta property="og:image" content="/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Besher Labban – Backend Engineer" />
+  <meta name="twitter:description" content="Node.js & NestJS backend engineer building resilient, observable platforms." />
+  <meta name="twitter:image" content="/og-image.jpg" />
+  <link rel="icon" href="/favicon.png" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#0d1117; --bg-alt:#161b22; --text:#e6edf3; --muted:#9ca3af; --accent:#00bcd4; --accent-alt:#ffb347; --radius:12px; --font-sans:'Inter',system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI','Roboto','Ubuntu','Helvetica Neue',Arial,sans-serif; }
+    *{box-sizing:border-box;margin:0;padding:0;}
+  body{font-family:var(--font-sans);background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased;}
+    a{color:var(--accent);text-decoration:none;}a:hover{text-decoration:underline;}
+  header{padding:52px 24px 30px;text-align:center;}
+  header .identity{display:flex;align-items:center;justify-content:center;gap:14px;margin:0 auto 8px;}
+  .avatar-wrap{width:120px;height:120px;padding:3px;border-radius:20px;background:linear-gradient(135deg,var(--accent),var(--accent-alt));box-shadow:0 6px 22px -10px rgba(0,188,212,.35),0 1px 0 0 rgba(255,255,255,.03) inset;flex:0 0 auto}
+  .avatar{width:100%;height:100%;border-radius:16px;object-fit:cover;display:block;background:#1f2731}
+    header h1{margin:0 0 14px;font-size:clamp(2.4rem,5.5vw,3.6rem);background:linear-gradient(90deg,var(--accent),var(--accent-alt));-webkit-background-clip:text;background-clip:text;color:transparent;letter-spacing:.5px;}
+    header p{max-width:760px;margin:0 auto;font-size:1.05rem;opacity:.92;}
+    .download-btn{display:inline-block;margin-top:18px;background:var(--accent);color:#042c33;font-weight:600;padding:14px 26px;border-radius:var(--radius);font-size:.95rem;box-shadow:0 4px 14px -4px rgba(0,188,212,.4);transition:.25s background,color,box-shadow;}
+    .download-btn:hover{background:var(--accent-alt);color:#222;text-decoration:none;box-shadow:0 4px 18px -4px rgba(255,179,71,.55);}    
+    main{max-width:1300px;margin:0 auto;padding:10px 30px 80px;}
+    .dual{display:grid;gap:28px;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));align-items:start;}
+    section.block{background:var(--bg-alt);padding:30px 28px 34px;border:1px solid #212c37;border-radius:var(--radius);position:relative;overflow:hidden;}
+    /* Add vertical spacing between stacked sections to avoid visual overlap */
+    .block + .block{margin-top:20px;}
+    section.block h2{margin:0 0 18px;font-size:1.22rem;letter-spacing:.6px;display:flex;align-items:center;gap:10px;}
+    section.block h2 span.flag{font-size:.72rem;background:#1f2731;padding:4px 8px;border-radius:16px;letter-spacing:.5px;opacity:.75;}
+  ul.clean{list-style:none;} ul.clean li{margin:0 0 14px;}
+  /* bullets for nested lists inside sections */
+  section.block ul ul{list-style:disc; margin:8px 0 0 20px; opacity:.95;}
+    /* Ensure long words (including Arabic) wrap safely on narrow screens */
+    p, li{overflow-wrap:anywhere;}
+    .tag-group{display:flex;flex-wrap:wrap;gap:10px;margin:-4px 0 4px;}
+    .tag{background:#1f2731;padding:7px 13px;border-radius:30px;font-size:.7rem;letter-spacing:.55px;text-transform:uppercase;font-weight:600;white-space:nowrap;}
+    .rtl{direction:rtl;text-align:right;}
+    footer{text-align:center;padding:46px 24px 64px;font-size:.75rem;opacity:.55;}
+    .print-note{display:none;}
+    @media print{body{background:#fff;color:#000;}header,footer{background:none;color:#000;}section.block{break-inside:avoid;page-break-inside:avoid;} .download-btn{display:none;} .print-note{display:block;margin:10px 0 0;font-size:.65rem;color:var(--muted);} }
+  @media (max-width:760px){header{padding:46px 20px 20px;} header .identity{gap:12px;} .avatar-wrap{width:96px;height:96px;} .dual{gap:22px;} section.block{padding:24px 22px 28px;}}
+  </style>
+  <script>document.documentElement.classList.remove('no-js');</script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Besher Labban",
+    "alternateName": "بشر لبان",
+    "url": "https://besherlabban.dev/",
+    "jobTitle": "Backend Developer",
+    "email": "mailto:besherlabban@gmail.com",
+    "telephone": "+963964634015",
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "SY",
+      "addressLocality": "Aleppo"
+    },
+    "knowsLanguage": ["ar", "en"],
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Protech Agency"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a href="#cv" class="skip-link" style="position:absolute;left:-999px;top:auto;width:1px;height:1px;overflow:hidden;">Skip to CV</a>
+  <header role="banner">
+    <div class="identity">
+      <div class="avatar-wrap">
+        <img class="avatar" src="/images/profile.jpg" alt="Portrait of Besher Labban" width="86" height="86" decoding="async" fetchpriority="high" />
+      </div>
+      <h1>Besher Labban</h1>
+    </div>
+    <p>
+      Backend Engineer specializing in Node.js and modern JavaScript frameworks. Experienced in building scalable and secure RESTful APIs, integrating cloud services (Firebase, Cloudinary), and developing efficient backend architectures with NestJS and Express.js.
+      | مهندس باك إند متخصص في Node.js وأُطر جافاسكربت الحديثة. متمرس في بناء واجهات REST آمنة وقابلة للتوسع وتكامل خدمات السحابة (Firebase, Cloudinary) وتطوير معماريات خلفية فعّالة باستخدام NestJS و Express.js.
+    </p>
+    <p style="margin-top:8px;opacity:.8;font-size:.95rem;">
+      Syria, Aleppo • <a href="tel:+963964634015">+963 964 634 015</a> • <a href="mailto:besherlabban@gmail.com">besherlabban@gmail.com</a>
+    </p>
+    <a class="download-btn" href="/Besher-Labban-CV.pdf" download rel="noopener" aria-label="Download Besher Labban CV as PDF">Download CV (PDF)</a>
+    <span class="print-note">Printed version — visit besherlabban.dev for interactive layout.</span>
+  </header>
+  <main id="cv" aria-label="Curriculum Vitae" role="main">
+    <div class="dual">
+      <div>
+        <section class="block" aria-labelledby="exp-en">
+          <h2 id="exp-en">Experience <span class="flag" aria-hidden="true">EN</span></h2>
+          <ul class="clean">
+            <li>
+              <strong>Backend Developer — Protech Agency</strong> (May 2025 – Present)
+              <ul>
+                <li>Developed and optimized scalable backend architectures using Node.js frameworks (NestJS/Express.js) to support high-performance applications.</li>
+                <li>Designed, implemented, and integrated RESTful APIs with frontend systems to ensure seamless data flow and reliability.</li>
+                <li>Collaborated with cross-functional teams to define technical requirements, enhance performance, and deliver new features efficiently.</li>
+                <li>Maintained code quality through best practices, testing, and documentation.</li>
+              </ul>
+            </li>
+          </ul>
+        </section>
+        <section class="block" aria-labelledby="edu-en">
+          <h2 id="edu-en">Education <span class="flag" aria-hidden="true">EN</span></h2>
+          <ul class="clean">
+            <li><strong>Bachelor’s Degree in Information Engineering</strong></li>
+          </ul>
+        </section>
+        <section class="block" aria-labelledby="skills-en">
+          <h2 id="skills-en">Skills <span class="flag" aria-hidden="true">EN</span></h2>
+          <div class="tag-group" aria-label="Technical skills">
+            <span class="tag">Node.js</span><span class="tag">NestJS</span><span class="tag">Express.js</span><span class="tag">PostgreSQL</span><span class="tag">MongoDB</span><span class="tag">TypeORM</span><span class="tag">Mongoose</span><span class="tag">Swagger</span><span class="tag">Postman</span><span class="tag">Cloudinary</span><span class="tag">Firebase</span><span class="tag">WebSockets</span>
+          </div>
+        </section>
+        <section class="block" aria-labelledby="projects-en">
+          <h2 id="projects-en">Projects <span class="flag" aria-hidden="true">EN</span></h2>
+          <ul class="clean">
+            <li>
+              <strong>min byty</strong>
+              <ul>
+                <li>Enables remote product selling and secure online payments.</li>
+                <li>Real-time chat for smooth communication between sellers and buyers.</li>
+                <li>Interactive posts and reels for product showcasing and social engagement.</li>
+                <li>Comprehensive user profiles with product listings and order tracking.</li>
+                <li>Instant notifications for messages, sales, and system updates.</li>
+                <li>Smart admin dashboard with sales analytics and content moderation tools.</li>
+              </ul>
+            </li>
+            <li>
+              <strong>Booka</strong>
+              <ul>
+                <li>Real-time café table booking based on user location and schedule.</li>
+                <li>Dynamic menus with images, categories, and price filtering.</li>
+                <li>Online ordering and cashless payments directly through the app.</li>
+                <li>Café management module for tables, reservations, and customer data.</li>
+                <li>Real-time push notifications for booking confirmations and order status.</li>
+                <li>Admin panel for café managers to monitor operations and reports.</li>
+              </ul>
+            </li>
+          </ul>
+        </section>
+        <section class="block" aria-labelledby="languages-en">
+          <h2 id="languages-en">Languages <span class="flag" aria-hidden="true">EN</span></h2>
+          <ul class="clean"><li>Arabic (Native), English (Upper-Intermediate)</li></ul>
+        </section>
+        <section class="block" aria-labelledby="additional-en">
+          <h2 id="additional-en">Additional Information <span class="flag" aria-hidden="true">EN</span></h2>
+          <ul class="clean">
+            <li>Strong knowledge of software engineering principles, system design, and API architecture.</li>
+            <li>Experienced in backend development using Node.js, NestJS, and Express.js.</li>
+            <li>Skilled with databases (PostgreSQL, MongoDB, TypeORM, Mongoose).</li>
+            <li>Proficient in API documentation with Swagger and testing using Postman.</li>
+            <li>Experienced in cloud integration (Cloudinary, Firebase).</li>
+            <li>Implemented real-time notifications and WebSocket communication.</li>
+          </ul>
+        </section>
+      </div>
+      <div class="rtl" lang="ar" aria-label="المحتوى باللغة العربية">
+        <section class="block" aria-labelledby="exp-ar">
+          <h2 id="exp-ar">الخبرة <span class="flag" aria-hidden="true">AR</span></h2>
+          <ul class="clean">
+            <li>
+              <strong>مطوّر باك إند — Protech Agency</strong> (مايو 2025 – حتى الآن)
+              <ul>
+                <li>تطوير وتحسين معماريات خلفية قابلة للتوسع باستخدام أطر Node.js (NestJS/Express.js) لدعم تطبيقات عالية الأداء.</li>
+                <li>تصميم وتطوير ودمج واجهات REST مع الواجهات الأمامية لضمان سلاسة تدفق البيانات واعتمادية الأنظمة.</li>
+                <li>التعاون مع فرق متعددة التخصصات لتحديد المتطلبات التقنية وتحسين الأداء وتسليم الميزات بكفاءة.</li>
+                <li>الحفاظ على جودة الكود عبر أفضل الممارسات والاختبارات والتوثيق.</li>
+              </ul>
+            </li>
+          </ul>
+        </section>
+        <section class="block" aria-labelledby="edu-ar">
+          <h2 id="edu-ar">التعليم <span class="flag" aria-hidden="true">AR</span></h2>
+          <ul class="clean">
+            <li><strong>درجة البكالوريوس في هندسة المعلومات</strong></li>
+          </ul>
+        </section>
+        <section class="block" aria-labelledby="skills-ar">
+          <h2 id="skills-ar">المهارات <span class="flag" aria-hidden="true">AR</span></h2>
+          <div class="tag-group" aria-label="المهارات التقنية">
+            <span class="tag">Node.js</span><span class="tag">NestJS</span><span class="tag">Express.js</span><span class="tag">PostgreSQL</span><span class="tag">MongoDB</span><span class="tag">TypeORM</span><span class="tag">Mongoose</span><span class="tag">Swagger</span><span class="tag">Postman</span><span class="tag">Cloudinary</span><span class="tag">Firebase</span><span class="tag">WebSockets</span>
+          </div>
+        </section>
+        <section class="block" aria-labelledby="projects-ar">
+          <h2 id="projects-ar">المشاريع <span class="flag" aria-hidden="true">AR</span></h2>
+          <ul class="clean">
+            <li>
+              <strong>min byty</strong>
+              <ul>
+                <li>يتيح بيع المنتجات عن بُعد ومدفوعات آمنة عبر الإنترنت.</li>
+                <li>دردشة آنية لتواصل سلس بين البائعين والمشترين.</li>
+                <li>منشورات ومقاطع قصيرة تفاعلية لاستعراض المنتجات وتعزيز التفاعل.</li>
+                <li>ملفات شخصية شاملة مع قوائم المنتجات وتتبع الطلبات.</li>
+                <li>إشعارات فورية للرسائل والمبيعات وتحديثات النظام.</li>
+                <li>لوحة تحكم ذكية مع تحليلات المبيعات وأدوات الإشراف على المحتوى.</li>
+              </ul>
+            </li>
+            <li>
+              <strong>Booka</strong>
+              <ul>
+                <li>حجز طاولات المقاهي آنياً بالاعتماد على الموقع والجدول.</li>
+                <li>قوائم ديناميكية بالصور والفئات وفلاتر الأسعار.</li>
+                <li>طلبات ودفع غير نقدي داخل التطبيق.</li>
+                <li>وحدة لإدارة الطاولات والحجوزات وبيانات العملاء.</li>
+                <li>إشعارات فورية لتأكيد الحجز وحالة الطلب.</li>
+                <li>لوحة إدارة لمراقبة العمليات والتقارير.</li>
+              </ul>
+            </li>
+          </ul>
+        </section>
+        <section class="block" aria-labelledby="languages-ar">
+          <h2 id="languages-ar">اللغات <span class="flag" aria-hidden="true">AR</span></h2>
+          <ul class="clean"><li>العربية (لغة أم) – الإنجليزية (فوق المتوسط)</li></ul>
+        </section>
+        <section class="block" aria-labelledby="additional-ar">
+          <h2 id="additional-ar">معلومات إضافية <span class="flag" aria-hidden="true">AR</span></h2>
+          <ul class="clean">
+            <li>معرفة قوية بمبادئ هندسة البرمجيات وتصميم الأنظمة وهندسة واجهات البرمجة.</li>
+            <li>خبرة في تطوير الباك إند باستخدام Node.js و NestJS و Express.js.</li>
+            <li>مهارة في قواعد البيانات (PostgreSQL و MongoDB و TypeORM و Mongoose).</li>
+            <li>توثيق الواجهات بـ Swagger والاختبار باستخدام Postman.</li>
+            <li>خبرة في تكامل الخدمات السحابية (Cloudinary و Firebase).</li>
+            <li>تنفيذ إشعارات آنية واتصالات WebSocket.</li>
+          </ul>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer role="contentinfo">© <span id="year"></span> Besher Labban. All rights reserved.</footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
