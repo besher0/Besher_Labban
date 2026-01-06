@@ -27,7 +27,7 @@
   body{font-family:var(--font-sans);background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased;}
     a{color:var(--accent);text-decoration:none;}a:hover{text-decoration:underline;}
   header{padding:52px 24px 30px;text-align:center;}
-  header .identity{display:flex;align-items:center;justify-content:center;gap:14px;margin:0 auto 8px;}
+  header .identity{display:flex;align-items:center;justify-content:center;gap:14px;margin:0 auto 8px;direction:ltr;}
   .avatar-wrap{width:120px;height:120px;padding:3px;border-radius:20px;background:linear-gradient(135deg,var(--accent),var(--accent-alt));box-shadow:0 6px 22px -10px rgba(0,188,212,.35),0 1px 0 0 rgba(255,255,255,.03) inset;flex:0 0 auto}
   .avatar{width:100%;height:100%;border-radius:16px;object-fit:cover;display:block;background:#1f2731}
     header h1{margin:0 0 14px;font-size:clamp(2.4rem,5.5vw,3.6rem);background:linear-gradient(90deg,var(--accent),var(--accent-alt));-webkit-background-clip:text;background-clip:text;color:transparent;letter-spacing:.5px;}
@@ -49,6 +49,11 @@
     .tag-group{display:flex;flex-wrap:wrap;gap:10px;margin:-4px 0 4px;}
     .tag{background:#1f2731;padding:7px 13px;border-radius:30px;font-size:.7rem;letter-spacing:.55px;text-transform:uppercase;font-weight:600;white-space:nowrap;}
     .rtl{direction:rtl;text-align:right;}
+    /* Hide the inactive language container */
+    .lang-hidden{display:none !important}
+    /* Language toggle button */
+    .lang-switch{position:absolute;right:24px;top:24px}
+    .lang-toggle{background:transparent;border:1px solid rgba(255,255,255,.06);color:var(--text);padding:8px 12px;border-radius:999px;font-weight:600;cursor:pointer}
     footer{text-align:center;padding:46px 24px 64px;font-size:.75rem;opacity:.55;}
     .print-note{display:none;}
     @media print{body{background:#fff;color:#000;}header,footer{background:none;color:#000;}section.block{break-inside:avoid;page-break-inside:avoid;} .download-btn{display:none;} .print-note{display:block;margin:10px 0 0;font-size:.65rem;color:var(--muted);} }
@@ -87,19 +92,27 @@
       </div>
       <h1>Besher Labban</h1>
     </div>
-    <p>
+    <p id="intro-en">
       Backend Engineer specializing in Node.js and modern JavaScript frameworks. Experienced in building scalable and secure RESTful APIs, integrating cloud services (Firebase, Cloudinary), and developing efficient backend architectures with NestJS and Express.js.
-      | مهندس باك إند متخصص في Node.js وأُطر جافاسكربت الحديثة. متمرس في بناء واجهات REST آمنة وقابلة للتوسع وتكامل خدمات السحابة (Firebase, Cloudinary) وتطوير معماريات خلفية فعّالة باستخدام NestJS و Express.js.
     </p>
-    <p style="margin-top:8px;opacity:.8;font-size:.95rem;">
+    <p id="intro-ar" class="rtl lang-hidden">
+      مهندس باك إند متخصص في Node.js وأُطر جافاسكربت الحديثة. متمرس في بناء واجهات REST آمنة وقابلة للتوسع وتكامل خدمات السحابة (Firebase, Cloudinary) وتطوير معماريات خلفية فعّالة باستخدام NestJS و Express.js.
+    </p>
+    <p id="contact-en" style="margin-top:8px;opacity:.8;font-size:.95rem;">
       Syria, Aleppo • <a href="tel:+963964634015">+963 964 634 015</a> • <a href="mailto:besherlabban@gmail.com">besherlabban@gmail.com</a>
     </p>
+    <p id="contact-ar" class="rtl lang-hidden" style="margin-top:8px;opacity:.8;font-size:.95rem;">
+      سوريا، حلب • <a href="tel:+963964634015">+963 964 634 015</a> • <a href="mailto:besherlabban@gmail.com">besherlabban@gmail.com</a>
+    </p>
     <a class="download-btn" href="/Besher-Labban-CV.pdf" download rel="noopener" aria-label="Download Besher Labban CV as PDF">Download CV (PDF)</a>
+    <div class="lang-switch" aria-hidden="false">
+      <button id="lang-toggle" class="lang-toggle" aria-pressed="false" aria-label="Toggle language">العربية</button>
+    </div>
     <span class="print-note">Printed version — visit besherlabban.dev for interactive layout.</span>
   </header>
   <main id="cv" aria-label="Curriculum Vitae" role="main">
     <div class="dual">
-      <div>
+      <div id="content-en">
         <section class="block" aria-labelledby="exp-en">
           <h2 id="exp-en">Experience <span class="flag" aria-hidden="true">EN</span></h2>
           <ul class="clean">
@@ -169,7 +182,7 @@
           </ul>
         </section>
       </div>
-      <div class="rtl" lang="ar" aria-label="المحتوى باللغة العربية">
+      <div id="content-ar" class="rtl" lang="ar" aria-label="المحتوى باللغة العربية">
         <section class="block" aria-labelledby="exp-ar">
           <h2 id="exp-ar">الخبرة <span class="flag" aria-hidden="true">AR</span></h2>
           <ul class="clean">
@@ -242,6 +255,61 @@
     </div>
   </main>
   <footer role="contentinfo">© <span id="year"></span> Besher Labban. All rights reserved.</footer>
-  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+  <script>
+    // set year
+    document.getElementById('year').textContent=new Date().getFullYear();
+
+    (function(){
+      const enContainer = document.getElementById('content-en');
+      const arContainer = document.getElementById('content-ar');
+      const introEn = document.getElementById('intro-en');
+      const introAr = document.getElementById('intro-ar');
+      const contactEn = document.getElementById('contact-en');
+      const contactAr = document.getElementById('contact-ar');
+      const btn = document.getElementById('lang-toggle');
+
+      function applyLang(lang){
+        if(lang === 'ar'){
+          enContainer.classList.add('lang-hidden');
+          arContainer.classList.remove('lang-hidden');
+          introEn.classList.add('lang-hidden');
+          introAr.classList.remove('lang-hidden');
+          contactEn.classList.add('lang-hidden');
+          contactAr.classList.remove('lang-hidden');
+          document.documentElement.lang = 'ar';
+          document.documentElement.dir = 'rtl';
+          btn.textContent = 'English';
+          btn.setAttribute('aria-pressed','true');
+        } else {
+          arContainer.classList.add('lang-hidden');
+          enContainer.classList.remove('lang-hidden');
+          introAr.classList.add('lang-hidden');
+          introEn.classList.remove('lang-hidden');
+          contactAr.classList.add('lang-hidden');
+          contactEn.classList.remove('lang-hidden');
+          document.documentElement.lang = 'en';
+          document.documentElement.dir = 'ltr';
+          btn.textContent = 'العربية';
+          btn.setAttribute('aria-pressed','false');
+        }
+        localStorage.setItem('site-lang', lang);
+      }
+
+      // toggle handler
+      btn.addEventListener('click', function(){
+        const current = document.documentElement.lang || 'en';
+        applyLang(current === 'en' ? 'ar' : 'en');
+      });
+
+      // initialize from localStorage or browser preference
+      const saved = localStorage.getItem('site-lang');
+      if(saved === 'ar' || saved === 'en'){
+        applyLang(saved);
+      } else {
+        const nav = (navigator.language || navigator.userLanguage || 'en').toLowerCase();
+        applyLang(nav.indexOf('ar') === 0 ? 'ar' : 'en');
+      }
+    })();
+  </script>
 </body>
 </html>
